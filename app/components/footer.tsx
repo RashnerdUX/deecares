@@ -58,7 +58,7 @@ const DeeCaresFooter = () => {
                     </div>
                 </div>
                 <div className="max-w-300 mx-auto px-4 mt-20 pt-8 border-t border-on-primary/10 flex flex-col md:flex-row justify-between items-center gap-4 opacity-60 font-label-sm">
-                    <p className="text-center md:text-left">© 2026 DeeCares Foundation. Empowering elderly lives in Nigeria.</p>
+                    <p className="text-center md:text-left">© 2026 DeeCares Foundation — Caring for the Elderly, Building Stronger Communities.</p>
                     <div className="flex gap-6">
                         <a className="hover:underline" href="#">Privacy Policy</a>
                         <a className="hover:underline" href="#">Terms of Service</a>

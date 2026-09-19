@@ -27,6 +27,7 @@
   --color-neutral-foreground: hsl(var(--neutral-foreground));
   --color-outline: hsl(var(--outline));
   --color-outline-variant: hsl(var(--outline-variant));
+  --color-primary-container: hsl(var(--primary-container));
 }
 
 @layer base {
@@ -50,6 +51,7 @@
     --success: 122 39% 49%;
     --neutral-background: 210 29% 97%;
     --outline-variant: 218 18% 79%;
+    --primary-container: 204 100% 39%;
   }
   .dark{
     --primary:208 70% 60%;
@@ -152,6 +154,15 @@ html,body{@apply min-h-screen bg-background text-foreground;scroll-behavior:smoo
 }
 
 .program-card{@apply rounded-3xl bg-card p-6 border border-border shadow-sm;}
+
+.program-card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+.glass-effect {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+}
 
 .stat-card{@apply rounded-2xl bg-card p-6 border border-border text-center shadow-sm;}
 
