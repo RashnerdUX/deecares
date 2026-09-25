@@ -1,11 +1,63 @@
-const stories = [
-  { year: "LAGOS, 2023", title: "Mama Adebayo: Reconnecting with Life", copy: "After losing her husband and seeing her children relocate abroad, Mama Adebayo lived in isolation for three years. Through DeeCares' 'Tech for Seniors' program, she learned to use digital tools, reconnecting her with her grandchildren and a community of local elders.", image: "https://vsrcjtowcixvisnzlzyv.supabase.co/storage/v1/object/public/outreach-images/30-05-2026/DSC_0127.jpg", side: "left" },
-  { year: "ENUGU, 2024", title: "Pa Okoro: Healthcare at the Doorstep", copy: "Living in a remote village with mobility issues, Pa Okoro struggled to manage his hypertension. Our mobile health team now visits him monthly, providing medication and physical therapy right at his home.", image: "https://vsrcjtowcixvisnzlzyv.supabase.co/storage/v1/object/public/outreach-images/30-05-2026/DSC_0183.jpg", side: "right" },
+type story = {
+  year: string,
+  title: string,
+  copy: string,
+  image: string,
+  side: string,
+  quote: string,
+}
+
+
+const stories: story[] = [
+  { year: "OSOGBO, 2026", title: "Mama Adebayo: Reconnecting with Life", copy: "After losing her husband and seeing her children relocate abroad, Mama Adebayo lived in isolation for three years. Through DeeCares' 'Tech for Seniors' program, she learned to use digital tools, reconnecting her with her grandchildren and a community of local elders.", image: "https://vsrcjtowcixvisnzlzyv.supabase.co/storage/v1/object/public/outreach-images/30-05-2026/DSC_0127.jpg", side: "left", quote: "I felt like the world had forgotten me. Today, I'm teaching others how to use their phones. DeeCares didn't just give me medicine; they gave me a voice."},
+  { year: "LAGOS, 2026", title: "Pa Okoro: Healthcare at the Doorstep", copy: "Living in a remote village with mobility issues, Pa Okoro struggled to manage his hypertension. Our mobile health team now visits him monthly, providing medication and physical therapy right at his home.", image: "https://vsrcjtowcixvisnzlzyv.supabase.co/storage/v1/object/public/outreach-images/30-05-2026/DSC_0183.jpg", side: "right", quote: "Living in a remote village with mobility issues, Pa Okoro struggled to manage his hypertension. Our mobile health clinic now visits him monthly, providing medication and physical therapy right in his living room." },
 ];
 
 const StoriesSection = () => (
-  <section className="bg-neutral-background py-12 md:py-16" id="stories">
-    <div className="mx-auto max-w-300 px-6"><div className="mb-10 text-center"><h2 className="font-display text-xl font-semibold">Stories of Transformation</h2><p className="text-[9px] text-foreground/55">Behind every number is a real life touched. Meet some of the individuals whose lives are now a little brighter.</p></div><div className="space-y-10">{stories.map((story) => <article key={story.title} className={`grid items-center gap-6 md:grid-cols-2 md:gap-10 ${story.side === "right" ? "md:[&>img]:order-2" : ""}`}><img src={story.image} alt={story.title} className="h-56 w-full rounded-xl object-cover md:h-72" /><div className="max-w-md"><p className="text-[8px] font-semibold uppercase tracking-wide text-primary">{story.year}</p><h3 className="mt-2 font-display text-2xl font-bold leading-tight">{story.title}</h3><p className="mt-4 text-[9px] leading-4 text-foreground/60">{story.copy}</p><button className="mt-4 rounded-full bg-primary px-4 py-2 text-[8px] font-semibold text-primary-foreground">View Full Case Study</button></div></article>)}</div></div>
+  <section className="bg-surface-container-low py-12 md:py-16" id="stories">
+
+    {/* Heading */}
+    <div className="mx-auto max-w-300 px-6">
+      <div className="mb-16 text-center">
+        <h2 className="font-display text-4xl font-semibold mb-4">Stories of Transformation</h2>
+        <p className="text-base font-normal text-foreground/55 max-w-2xl mx-auto">Behind every number is a real life touched. Meet some of the individuals whose lives are now a little brighter.</p>
+      </div>
+
+      {/* Stories section */}
+      <div className="space-y-16">
+        {stories.map((story) => 
+          <article key={story.title} className="grid grid-cols-1 items-center gap-6 lg:grid-cols-2 md:gap-10">
+            {story.side === "right" ? (
+              <>
+                <div className="order-1 lg:order-0 p-6">
+                  <p className="text-primary font-semibold text-md uppercase tracking-widest mb-4 block">{story.year}</p>
+                  <h3 className="mb-6 font-display text-5xl font-bold leading-tight">{story.title}</h3>
+                  <p className="mb-10 text-[18px] font-normal text-foreground/60">{story.copy}</p>
+                  <div className="border-l-4 border-primary pl-6 py-2 italic text-base font-normal text-on-surface mb-10">{story.quote}</div>
+                  <button className="bg-primary text-primary-foreground px-10 py-4 rounded-full font-semibold text-base hover:shadow-lg transition-all">View Full Case Study</button>
+                </div>
+                <div className="order-2 lg:order-0 rounded-4xl overflow-hidden aspect-4/5 md:aspect-video lg:aspect-auto shadow-xl group">
+                  <img src={story.image} alt={story.title} className="h-full w-full rounded-xl object-cover transition-transform duration-700 group-hover:scale-105" />
+                </div>
+              </>
+            ) : (
+              <>
+                <div className="order-2 lg:order-0 rounded-4xl overflow-hidden aspect-4/5 md:aspect-video lg:aspect-auto shadow-xl group">
+                  <img src={story.image} alt={story.title} className="h-full w-full rounded-xl object-cover transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div className="order-1 lg:order-0 p-6">
+                  <p className="text-primary font-semibold text-md uppercase tracking-widest mb-4 block">{story.year}</p>
+                  <h3 className="mb-6 font-display text-5xl font-bold leading-tight">{story.title}</h3>
+                  <p className="mb-10 text-[18px] font-normal text-foreground/60">{story.copy}</p>
+                  <div className="border-l-4 border-primary pl-6 py-2 italic text-base font-normal text-on-surface mb-10">{story.quote}</div>
+                  <button className="bg-primary text-primary-foreground px-10 py-4 rounded-full font-semibold text-base hover:shadow-lg transition-all">View Full Case Study</button>
+                </div>
+              </>
+            )}
+          </article>
+        )}
+      </div>
+    </div>
   </section>
 );
 
