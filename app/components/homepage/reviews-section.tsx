@@ -65,8 +65,8 @@ const ReviewCard = ({first_name, last_name, title, location, reviewBody}:ReviewC
             <div className="mt-8 flex items-center gap-4">
                 <div className="w-12 h-12 rounded-full bg-primary/15 flex items-center justify-center font-bold text-primary">{first_name.charAt(0)+last_name.charAt(0)}</div>
                 <div>
-                    <p className="font-sm text-foreground/80">{first_name} {last_name}</p>
-                    <div className="font-xs text-foreground/70 flex gap-1">
+                    <p className="text-label-md text-foreground">{first_name} {last_name}</p>
+                    <div className="text-body-sm text-muted-foreground flex gap-1">
                         <p>{title}</p>
                         <p>{location}</p>
                     </div>

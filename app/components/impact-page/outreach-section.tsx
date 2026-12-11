@@ -19,7 +19,7 @@ const OutreachSection = () => (
           
           <ul className="space-y-4">
             {states.map((state) =>
-              <li className="flex items-center gap-4">
+              <li key={state.name} className="flex items-center gap-4">
                 <span className="w-2 h-2 rounded-full bg-primary"></span>
                 <span className="font-semibold text-[16px]">{state.name}</span>
               </li>

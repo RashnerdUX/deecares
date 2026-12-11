@@ -46,7 +46,7 @@ const ProgramCard = ({icon, title, body, to}:ProgramCardsProps) => {
             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
                 {icon}
             </div>
-            <h3 className="font-semibold text-md text-primary mb-4 text-2xl">{title}</h3>
+            <h3 className="font-semibold text-primary mb-4 text-2xl">{title}</h3>
             <p className="text-foreground/70 mb-6">{body}</p>
             <Link className="text-primary font-normal flex items-center gap-1 hover:gap-2 transition-all" to={to} aria-label={`Explore ${title}`}>Explore <MdOutlineArrowForward aria-hidden="true" className="text-sm"/></Link>
         </div>

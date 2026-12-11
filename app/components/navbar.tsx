@@ -54,7 +54,7 @@ const Navbar = () => {
                 {/* Desktop Menu */}
                 <div className="hidden md:flex items-center justify-between">
                     <Link to="/">
-                        <img src="/logo/deecares-logo.svg" alt="The logo for DeeCares Foundation. Leads you to the homepage" className="h-40 w-auto"/>
+                        <img src="/logo/deecares-logo.svg" alt="DeeCares Foundation home" className="h-11 w-auto"/>
                     </Link>
                     <div className="flex gap-8 items-center">
                         {navLinks.slice(1).map((link, index) => (
@@ -75,20 +75,20 @@ const Navbar = () => {
                 {/* Mobile Menu */}
                 <div className="md:hidden flex justify-between items-center">
                     <Link to={"/"}>
-                        <img src="/logo/deecarea-icon-logo.svg" alt="The Icon for DeeCares logo" className="h-20 w-auto"/>
+                        <img src="/logo/deecarea-icon-logo.svg" alt="DeeCares Foundation home" className="h-10 w-auto"/>
                     </Link>
-                    <button type='button' onClick={openMobileMenu}>
+                    <button type="button" onClick={openMobileMenu} aria-label="Open menu">
                         <LuMenu size={24} />
                     </button>
                 </div>
                 
                 {/* Mobile Navigation */}
                 {isMobileMenuOpen && (
-                    <div className="fixed inset-0 bg-black/50 backdrop-blur-sm bg-opacity-50 z-50">
+                    <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50">
                         <div className="bg-surface max-w-full min-h-full p-6 relative flex flex-col justify-between">
                             {/* Cancel button row */}
                             <div className="flex justify-end items-center">
-                                <button type="button" onClick={closeMobileMenu}><MdOutlineClose size={32} /></button>
+                                <button type="button" onClick={closeMobileMenu} aria-label="Close menu"><MdOutlineClose size={32} /></button>
                             </div>
                             <div className="flex my-6 px-2 flex-col items-center text-center">
                                 <ul className="space-y-6 text-2xl font-medium">

@@ -31,7 +31,7 @@ const StoriesSection = () => (
             {story.side === "right" ? (
               <>
                 <div className="order-1 lg:order-0 p-6">
-                  <p className="text-primary font-semibold text-md uppercase tracking-widest mb-4 block">{story.year}</p>
+                  <p className="text-primary text-label-md uppercase tracking-widest mb-4 block">{story.year}</p>
                   <h3 className="mb-6 font-display text-5xl font-bold leading-tight">{story.title}</h3>
                   <p className="mb-10 text-[18px] font-normal text-foreground/60">{story.copy}</p>
                   <div className="border-l-4 border-primary pl-6 py-2 italic text-base font-normal text-foreground mb-10">{story.quote}</div>
@@ -47,7 +47,7 @@ const StoriesSection = () => (
                   <img src={story.image} alt={story.title} className="h-full w-full rounded-xl object-cover transition-transform duration-700 group-hover:scale-105" />
                 </div>
                 <div className="order-1 lg:order-0 p-6">
-                  <p className="text-primary font-semibold text-md uppercase tracking-widest mb-4 block">{story.year}</p>
+                  <p className="text-primary text-label-md uppercase tracking-widest mb-4 block">{story.year}</p>
                   <h3 className="mb-6 font-display text-5xl font-bold leading-tight">{story.title}</h3>
                   <p className="mb-10 text-[18px] font-normal text-foreground/60">{story.copy}</p>
                   <div className="border-l-4 border-primary pl-6 py-2 italic text-base font-normal text-foreground mb-10">{story.quote}</div>

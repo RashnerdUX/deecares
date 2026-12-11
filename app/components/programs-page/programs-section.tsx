@@ -77,7 +77,7 @@ const CoreProgramsSection = () => {
           <div className="flex flex-wrap justify-between mb-10">
             <div className="space-y-4">
               <h2 className="text-primary font-bold text-5xl">Our Core Programs</h2>
-              <p className="text-foreground/70 font-normal text-md">Sustainable programs for the well being of Senior citizens</p>
+              <p className="text-body-lg text-muted-foreground">Sustainable programs for the well being of Senior citizens</p>
             </div>
           </div>
 
@@ -146,7 +146,7 @@ const ProgramCard = ({pillar, pillarIcon, imageUrl, altText, title, body, progra
       {/* Text */}
       <div className="p-5 grow flex flex-col">
         <h3 className="font-bold text-4xl mb-8 text-foreground/80">{title}</h3>
-        <p className="text-foreground/60 font-base mb-6">{body}</p>
+        <p className="text-body-md text-muted-foreground mb-6">{body}</p>
         <div className="space-y-2 mb-10">
           {programPoints.map((point, index) => (
             <ProgramPillarItem

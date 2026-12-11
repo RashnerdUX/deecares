@@ -59,9 +59,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
         {/* Header & Nav Bar */}
         <DeeCaresHeader />
         {children}
+        <DeeCaresFooter />
         <ScrollRestoration />
         <Scripts />
-        <DeeCaresFooter />
       </body>
     </html>
   );
