@@ -30,7 +30,7 @@ const OutreachSection = () => (
         {/* The Image of South West */}
         <div className="lg:col-span-8">
           <div className="aspect-video w-full rounded-2xl overflow-hidden shadow-lg border border-outline-variant relative group">
-            <div className="absolute inset-0 bg-neutral-bg flex items-center justify-center">
+            <div className="absolute inset-0 bg-neutral-background flex items-center justify-center">
               <img src="https://vsrcjtowcixvisnzlzyv.supabase.co/storage/v1/object/public/deecares-assets/south-west-map.jpg" alt="A map showing the two states that we are currently able to reach" className="w-full h-full object-cover filter grayscale-[0.5] contrast-[1.1]" />
             </div>
           </div>

@@ -10,8 +10,8 @@ const DeeCaresFooter = () => {
                 <div className="flex flex-col md:flex-row justify-between items-start max-w-300 mx-auto px-4 w-full gap-12">
                     {/* The Company details */}
                     <div className="max-w-xs space-y-6">
-                        <h2 className="text-headline-md font-headline-md font-bold text-primary-foreground">DeeCares Foundation</h2>
-                        <p className="font-body-md opacity-80">A registered non-profit organization dedicated to enhancing the quality of life for Nigeria's senior citizens through compassion, care, and community.</p>
+                        <h2 className="text-headline-md font-display font-bold text-primary-foreground">DeeCares Foundation</h2>
+                        <p className="opacity-80">A registered non-profit organization dedicated to enhancing the quality of life for Nigeria's senior citizens through compassion, care, and community.</p>
                         <div className="flex gap-4">
                             <FooterNavIconLink linkAddress="#" linkIcon={<MdOutlinePublic size={24} />} />
                             <FooterNavIconLink linkAddress="#" linkIcon={<MdOutlineMail size={24} />} />
@@ -57,7 +57,7 @@ const DeeCaresFooter = () => {
                         </div>
                     </div>
                 </div>
-                <div className="max-w-300 mx-auto px-4 mt-20 pt-8 border-t border-on-primary/10 flex flex-col md:flex-row justify-between items-center gap-4 opacity-60 font-label-sm">
+                <div className="max-w-300 mx-auto px-4 mt-20 pt-8 border-t border-primary-foreground/10 flex flex-col md:flex-row justify-between items-center gap-4 opacity-60 text-label-sm">
                     <p className="text-center md:text-left">© 2026 DeeCares Foundation — Caring for the Elderly, Building Stronger Communities.</p>
                     <div className="flex gap-6">
                         <a className="hover:underline" href="#">Privacy Policy</a>

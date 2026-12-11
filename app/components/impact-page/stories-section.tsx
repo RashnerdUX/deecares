@@ -33,7 +33,7 @@ const StoriesSection = () => (
                   <p className="text-primary font-semibold text-md uppercase tracking-widest mb-4 block">{story.year}</p>
                   <h3 className="mb-6 font-display text-5xl font-bold leading-tight">{story.title}</h3>
                   <p className="mb-10 text-[18px] font-normal text-foreground/60">{story.copy}</p>
-                  <div className="border-l-4 border-primary pl-6 py-2 italic text-base font-normal text-on-surface mb-10">{story.quote}</div>
+                  <div className="border-l-4 border-primary pl-6 py-2 italic text-base font-normal text-foreground mb-10">{story.quote}</div>
                   <button className="bg-primary text-primary-foreground px-10 py-4 rounded-full font-semibold text-base hover:shadow-lg transition-all">View Full Case Study</button>
                 </div>
                 <div className="order-2 lg:order-0 rounded-4xl overflow-hidden aspect-4/5 md:aspect-video lg:aspect-auto shadow-xl group">
@@ -49,7 +49,7 @@ const StoriesSection = () => (
                   <p className="text-primary font-semibold text-md uppercase tracking-widest mb-4 block">{story.year}</p>
                   <h3 className="mb-6 font-display text-5xl font-bold leading-tight">{story.title}</h3>
                   <p className="mb-10 text-[18px] font-normal text-foreground/60">{story.copy}</p>
-                  <div className="border-l-4 border-primary pl-6 py-2 italic text-base font-normal text-on-surface mb-10">{story.quote}</div>
+                  <div className="border-l-4 border-primary pl-6 py-2 italic text-base font-normal text-foreground mb-10">{story.quote}</div>
                   <button className="bg-primary text-primary-foreground px-10 py-4 rounded-full font-semibold text-base hover:shadow-lg transition-all">View Full Case Study</button>
                 </div>
               </>

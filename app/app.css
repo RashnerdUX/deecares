@@ -29,10 +29,42 @@
   --color-error: hsl(var(--error));
   --color-warning:hsl(var(--warning));
   --color-neutral-background: hsl(var(--neutral-background));
-  --color-neutral-foreground: hsl(var(--neutral-foreground));
   --color-outline: hsl(var(--outline));
   --color-outline-variant: hsl(var(--outline-variant));
   --color-primary-container: hsl(var(--primary-container));
+
+  /* Type scale (DESIGN.md). Pair headline sizes with font-display. */
+  --text-headline-display: 64px;
+  --text-headline-display--line-height: 1.1;
+  --text-headline-display--letter-spacing: -0.03em;
+  --text-headline-display--font-weight: 700;
+  --text-headline-display-mobile: 40px;
+  --text-headline-display-mobile--line-height: 1.1;
+  --text-headline-display-mobile--letter-spacing: -0.02em;
+  --text-headline-display-mobile--font-weight: 700;
+  --text-headline-lg: 48px;
+  --text-headline-lg--line-height: 1.15;
+  --text-headline-lg--letter-spacing: -0.02em;
+  --text-headline-lg--font-weight: 700;
+  --text-headline-md: 36px;
+  --text-headline-md--line-height: 1.2;
+  --text-headline-md--letter-spacing: -0.01em;
+  --text-headline-md--font-weight: 600;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 1.7;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 1.6;
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 1.5;
+  --text-label-lg: 16px;
+  --text-label-lg--line-height: 1.2;
+  --text-label-lg--font-weight: 600;
+  --text-label-md: 14px;
+  --text-label-md--line-height: 1.2;
+  --text-label-md--font-weight: 600;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 1.2;
+  --text-label-sm--font-weight: 600;
 }
 
 @layer base {
@@ -50,7 +82,7 @@
     --muted-foreground:210 12% 40%;
     --border:210 18% 88%;
     --surface: 0 0% 100%;
-    --surface-container: 218 18% 79%;
+    --surface-container: 210 12% 93%;
     --surface-container-low: 210 18% 96%;
     --surface-container-low-foreground: 210 28% 13%;
     --secondary-container: 203 99% 68%;
@@ -61,6 +93,7 @@
     --error: 0 85% 60%;
     --warning: 45 100% 51%;
     --neutral-background: 210 29% 97%;
+    --outline: 215 8% 48%;
     --outline-variant: 218 18% 79%;
     --primary-container: 204 100% 39%;
   }

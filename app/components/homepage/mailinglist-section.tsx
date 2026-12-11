@@ -11,7 +11,7 @@ const MailingListSection = () => {
                             <input className="grow px-6 py-4 rounded-lg bg-neutral-background border-none focus:ring-2 focus:ring-primary outline-none transition-all" placeholder="Your email address" type="email"/>
                             <button className="pill-button bg-primary text-primary-foreground px-8 py-4 font-semibold text-sm" type="submit">Subscribe Now</button>
                         </form>
-                        <p className="mt-4 font-label-sm text-on-surface-variant/60">We respect your privacy. Unsubscribe at any time.</p>
+                        <p className="mt-4 text-label-sm text-muted-foreground">We respect your privacy. Unsubscribe at any time.</p>
                     </div>
                 </div>
             </section>

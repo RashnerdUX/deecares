@@ -11,9 +11,9 @@ const ValuesSection = () => (
     <div className="mx-auto grid max-w-300 gap-5 px-6 md:grid-cols-3">
       {values.map((value) => (
         <article key={value.title} className="rounded-xl bg-card p-6 shadow-sm ring-1 ring-border/50">
-          <div className="mb-5 flex h-8 w-8 items-center justify-center rounded-md bg-secondary-container/30 text-primary">{value.icon}</div>
-          <h2 className="mb-3 text-lg font-semibold">{value.title}</h2>
-          <p className="whitespace-pre-line text-xs leading-5 text-foreground/65">{value.copy}</p>
+          <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-md bg-secondary-container/30 text-2xl text-primary">{value.icon}</div>
+          <h2 className="mb-3 font-display text-headline-md">{value.title}</h2>
+          <p className="whitespace-pre-line text-body-md text-muted-foreground">{value.copy}</p>
         </article>
       ))}
     </div>

@@ -7,7 +7,7 @@ const leaders = [
 
 const LeadershipSection = () => (
   <section className="bg-surface py-16 md:py-20" id="leadership">
-    <div className="mx-auto max-w-300 px-6"><div className="mb-8 text-center"><h2 className="font-display text-3xl font-bold">Our Leadership</h2><p className="text-[10px] text-foreground/55">The visionary minds and dedicated hearts leading the foundation's mission forward.</p></div><div className="grid grid-cols-2 gap-5 md:grid-cols-4">{leaders.map(([image, name, role]) => <div key={name}><img src={image} alt={name} className="aspect-[0.82] w-full rounded-lg object-cover" /><h3 className="mt-2 text-[10px] font-semibold">{name}</h3><p className="text-[8px] text-foreground/55">{role}</p></div>)}</div></div>
+    <div className="mx-auto max-w-300 px-6"><div className="mb-12 text-center"><h2 className="font-display text-headline-md md:text-headline-lg">Our Leadership</h2><p className="mt-2 text-body-md text-muted-foreground">The visionary minds and dedicated hearts leading the foundation's mission forward.</p></div><div className="grid grid-cols-2 gap-6 md:grid-cols-4">{leaders.map(([image, name, role]) => <div key={name}><img src={image} alt={name} className="aspect-[0.82] w-full rounded-lg object-cover" /><h3 className="mt-3 text-label-lg">{name}</h3><p className="mt-1 text-body-sm text-muted-foreground">{role}</p></div>)}</div></div>
   </section>
 );
 

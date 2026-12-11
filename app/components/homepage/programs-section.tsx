@@ -45,7 +45,7 @@ const ProgramCard = ({icon, title, body}:ProgramCardsProps) => {
                 {icon}
             </div>
             <h3 className="font-semibold text-md text-primary mb-4 text-2xl">{title}</h3>
-            <p className="font-body-md text-foreground/70 mb-6">{body}</p>
+            <p className="text-foreground/70 mb-6">{body}</p>
             <a className="text-primary font-normal flex items-center gap-1 hover:gap-2 transition-all" href="#">Explore <MdOutlineArrowForward className="text-sm"/></a>
         </div>
     );
