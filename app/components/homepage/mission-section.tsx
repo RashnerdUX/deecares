@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import { MdOutlineCheckCircleOutline } from "react-icons/md";
 
 const MissionSection = () => {
@@ -40,9 +41,9 @@ Specialized geriatric healthcare advocacy</p>
                             </li>
                         </ul>
                         {/* A button to learn more */}
-                        <button type="button" className="pill-button border-2 border-primary text-primary px-8 py-3 font-normal text-base hover:bg-primary/5 transition-colors">
+                        <Link to="/about-us" className="inline-flex pill-button border-2 border-primary text-primary px-8 py-3 font-normal text-base hover:bg-primary/5 transition-colors">
                             Learn More About Our Mission
-                        </button>
+                        </Link>
                     </div>
                 </div>
             </section>

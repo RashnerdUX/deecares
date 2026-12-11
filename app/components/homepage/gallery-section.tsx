@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import { MdOutlineGridView } from "react-icons/md";
 
 const topImages: GalleryImageProps[] = [
@@ -34,7 +35,7 @@ const GallerySection = () => {
                             <h2 className="font-bold text-[48px] text-primary"> See Us In Action </h2>
                             <p className="font-normal text-lg text-foreground/70">Moments from our recent community outreaches and events across the nation.</p>
                         </div>
-                        <button className="hidden md:flex items-center gap-2 text-primary font-sm hover:underline transition-all">View Full Gallery <MdOutlineGridView /></button>
+                        <Link to="/gallery" className="hidden md:flex items-center gap-2 text-primary text-label-lg hover:underline transition-all">View Full Gallery <MdOutlineGridView aria-hidden="true" /></Link>
                     </div>
                     {/* A grid of images */}
                     <div className="columns-1 md:columns-3 gap-6 space-y-6">

@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import { FaPills } from "react-icons/fa6";
 import {MdOutlineDiversity1, MdHealthAndSafety, MdOutlineArrowForward} from "react-icons/md";
 
@@ -48,10 +49,10 @@ const SuccessSection = () => (
           <div className="flex-1 max-w-sm md:max-w-max">
             <h3 className="text-4xl font-semibold mb-4">Advocacy Reach</h3>
             <p className="text-base text-foreground/65">Our Outreaches have shed light on the need to care for our Elderly population and increased efforts in that regard.</p>
-            <button type="button" className="mt-6 text-primary font-semibold text-base flex items-center gap-1 group">
+            <Link to="/resources" className="mt-6 text-primary font-semibold text-base inline-flex items-center gap-1 group">
               Read the Report
               <MdOutlineArrowForward className="group-hover:translate-x-1 transition-transform"/>
-            </button>
+            </Link>
           </div>
         </article>
       </div>

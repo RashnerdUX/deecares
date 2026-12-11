@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import { MdOutlinePlayCircleFilled } from "react-icons/md";
 
 
@@ -36,7 +37,7 @@ const BlogSection = () => {
                 <div className="mx-auto max-w-300 px-4">
                     <div className="flex justify-between items-center mb-12">
                         <h2 className="font-display text-headline-md md:text-headline-lg text-primary">Latest Updates</h2>
-                        <a href="/blog" className="pill-button border-2 border-primary text-primary px-6 py-2 font-base"> View Blog</a>
+                        <Link to="/blog" className="inline-flex pill-button border-2 border-primary text-primary px-6 py-2 font-semibold">View Blog</Link>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         {topBlogPosts.map((blogPost, index)=> {

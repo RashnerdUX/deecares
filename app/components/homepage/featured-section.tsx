@@ -1,4 +1,20 @@
+import { useState } from "react";
+import { Link } from "react-router";
+import { shareOrCopy } from "~/utils/share";
+
 const FeaturedSection = () => {
+    const [shareStatus, setShareStatus] = useState<"idle" | "copied" | "failed">("idle");
+
+    const shareCampaign = async () => {
+        const result = await shareOrCopy({
+            title: "DeeCares Christmas Special",
+            text: "Help put a smile on the faces of elderly Nigerians this Christmas.",
+            url: `${window.location.origin}/#featured-section`,
+        });
+        if (result === "shared") return;
+        setShareStatus(result);
+        setTimeout(() => setShareStatus("idle"), 2500);
+    };
 
     return (
         <>
@@ -16,8 +32,11 @@ const FeaturedSection = () => {
                             <h2 className="font-bold text-2xl md:text-4xl text-wrap"> Christmas Special </h2>
                             <p className="font-normal text-lg opacity-90">Your little donation goes a long way to putting a smile on the Elderly and ensuring their continued ease of living on this blue planet</p>
                             <div className="flex flex-wrap gap-4">
-                                <button className="pill-button bg-surface text-primary px-10 py-4 font-normal text-sm">Sponsor Now</button>
-                                <button className="pill-button border border-primary-foreground/30 text-primary-foreground px-10 py-4 font-normal text-sm hover:bg-primary-foreground/10">Share Campaign</button>
+                                <Link to="/donate" className="inline-flex pill-button bg-surface text-primary px-10 py-4 font-normal text-sm">Sponsor Now</Link>
+                                <button type="button" onClick={shareCampaign} className="pill-button border border-primary-foreground/30 text-primary-foreground px-10 py-4 font-normal text-sm hover:bg-primary-foreground/10">
+                                    {shareStatus === "copied" ? "Link copied" : shareStatus === "failed" ? "Couldn't copy link" : "Share Campaign"}
+                                </button>
+                                <span className="sr-only" aria-live="polite">{shareStatus === "copied" ? "Campaign link copied to clipboard" : ""}</span>
                             </div>
                         </div>
                     </div>

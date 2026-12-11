@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import { MdOutlineFavorite, MdOutlineStarBorder } from "react-icons/md";
 
 const HeroSection = () => {
@@ -13,12 +14,12 @@ const HeroSection = () => {
                         <p className="font-normal text-lg text-foreground/70 max-w-lg">At DeeCares Foundation, we bridge the gap in elderly care through community health programs, social advocacy, and holistic support for the golden generation.</p>
                         {/* Hero section buttons */}
                         <div className="flex flex-wrap gap-4 pt-4">
-                            <button className="pill-button bg-primary text-primary-foreground px-8 py-4 font-normal text-base flex items-center gap-2"> 
+                            <Link to="/donate" className="pill-button bg-primary text-primary-foreground px-8 py-4 font-normal text-base flex items-center gap-2"> 
                                 Donate Now <MdOutlineFavorite size={20} />
-                            </button>
-                            <button className="pill-button border-2 border-primary text-primary px-8 py-4 font-normal text-base hover:bg-primary/5 transition-colors">
+                            </Link>
+                            <Link to="/volunteer" className="inline-flex pill-button border-2 border-primary text-primary px-8 py-4 font-normal text-base hover:bg-primary/5 transition-colors">
                                 Become A Volunteer
-                            </button>
+                            </Link>
                         </div>
                     </div>
 

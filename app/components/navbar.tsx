@@ -68,7 +68,7 @@ const Navbar = () => {
                         ))}
                     </div>
                     <div className="px-8">
-                        <button className="pill-button bg-primary text-primary-foreground px-6 py-3 font-medium text-base lg:text-lg scale-95 transition-transform duration-150 active:scale-90"> Donate Now</button>
+                        <Link to="/donate" className="inline-flex pill-button bg-primary text-primary-foreground px-6 py-3 font-medium text-base lg:text-lg scale-95 transition-transform duration-150 active:scale-90">Donate Now</Link>
                     </div>
                 </div>
 
@@ -101,8 +101,8 @@ const Navbar = () => {
                             <div className="flex flex-col gap-2 text-center items-center">
                                 <p className="text-sm text-foreground/80 font-semibold">© 2026 DeeCares Foundation</p>
                                 <div className="flex gap-4 text-sm text-foreground">
-                                    <a className="underline" href="#">Privacy Policy</a>
-                                    <a className="underline" href="#">Terms of Service</a>
+                                    <Link className="underline" to="/privacy" onClick={closeMobileMenu}>Privacy Policy</Link>
+                                    <Link className="underline" to="/terms" onClick={closeMobileMenu}>Terms of Service</Link>
                                 </div>
                             </div>
                         </div>

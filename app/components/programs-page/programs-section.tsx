@@ -16,7 +16,7 @@ const listOfPrograms: ProgramCardProps[] = [
     ],
     keyStatistic: "15k+",
     keyStatisticTitle: "Seniors Treated",
-    programUrl: "#"
+    programUrl: "/programs/preventive-health"
   },
   {
     pillar: "Social",
@@ -32,7 +32,7 @@ const listOfPrograms: ProgramCardProps[] = [
     ],
     keyStatistic: "40%",
     keyStatisticTitle: "Isolation Reduction",
-    programUrl: "#"
+    programUrl: "/programs/wellness-socialization"
   },
   {
     pillar: "Home",
@@ -48,7 +48,7 @@ const listOfPrograms: ProgramCardProps[] = [
     ],
     keyStatistic: "5200",
     keyStatisticTitle: "Visits Annually",
-    programUrl: "#"
+    programUrl: "/programs/home-visit-care"
   },
   {
     pillar: "Advocacy",
@@ -64,7 +64,7 @@ const listOfPrograms: ProgramCardProps[] = [
     ],
     keyStatistic: "3",
     keyStatisticTitle: "Bills Sponsored",
-    programUrl: "#"
+    programUrl: "/programs/advocacy-rights"
   },
 ]
 
@@ -162,7 +162,7 @@ const ProgramCard = ({pillar, pillarIcon, imageUrl, altText, title, body, progra
           <span className="text-primary font-bold text-4xl">{keyStatistic}</span>
           <span className="text-xs font-normal text-foreground/70 uppercase">{keyStatisticTitle}</span>
         </div>
-        <Link to={programUrl} className="flex items-center gap-1 text-primary text-base font-medium hover:gap-2 transition-all">
+        <Link to={programUrl} className="flex items-center gap-1 text-primary text-base font-medium hover:gap-2 transition-all" aria-label={`Learn more about ${title}`}>
           Learn More
           <MdOutlineChevronRight />
         </Link>
