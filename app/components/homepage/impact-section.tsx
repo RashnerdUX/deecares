@@ -7,17 +7,17 @@ const ImpactSection = () => {
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         {/* Number of people reached */}
                         <div className="impact-stat-container">
-                            <h3 className="impact-stat-title">100+</h3>
+                            <p className="impact-stat-title">100+</p>
                             <p className="impact-stat-value">Seniors Supported</p>
                         </div>
                         {/* Number of Communities reached */}
                         <div className="impact-stat-container">
-                            <h3 className="impact-stat-title">2+</h3>
+                            <p className="impact-stat-title">2+</p>
                             <p className="impact-stat-value">Communities Reached</p>
                         </div>
                         {/* Number of Partners */}
                         <div className="impact-stat-container">
-                            <h3 className="impact-stat-title">5+</h3>
+                            <p className="impact-stat-title">5+</p>
                             <p className="impact-stat-value">Active Partners</p>
                         </div>
                     </div>

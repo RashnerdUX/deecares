@@ -23,7 +23,7 @@ const DeeCaresFooter = () => {
                     <div className="grid grid-cols-2 md:grid-cols-3 gap-12 grow">
                         {/* Quick Links */}
                         <div>
-                            <h4 className="footer-link-header"> Quick Links </h4>
+                            <h3 className="footer-link-header"> Quick Links </h3>
                             <ul className="footer-link-list">
                                 <li><Link to={"#"} className="footer-link-item">Our Story</Link></li>
                                 <li><Link to={"#"} className="footer-link-item">Impact Stories</Link></li>
@@ -33,7 +33,7 @@ const DeeCaresFooter = () => {
                         </div>
                         {/* Resources */}
                         <div>
-                            <h4 className="footer-link-header"> Resources </h4>
+                            <h3 className="footer-link-header"> Resources </h3>
                             <ul className="footer-link-list">
                                 <li><Link to={"#"} className="footer-link-item">Annual Reports</Link></li>
                                 <li><Link to={"#"} className="footer-link-item">Outreach Reports</Link></li>
@@ -43,7 +43,7 @@ const DeeCaresFooter = () => {
                         </div>
                         {/* Contact details */}
                         <div>
-                            <h4 className="footer-link-header"> Contact </h4>
+                            <h3 className="footer-link-header"> Contact </h3>
                             <ul className="footer-link-list">
                                 <li className="flex items-start gap-2">
                                     <MdOutlineLocationOn size={20}/>

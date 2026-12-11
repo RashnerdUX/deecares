@@ -12,7 +12,7 @@ const HeroSection = () => {
                 {/* Image */}
                 <div className="relative">
                     <div className="aspect-square rounded-xl overflow-hidden shadow-xs">
-                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbZbOl57BkAQeGrkyijOlw6qTw0YLTniz8-HM-J1v265zMxtHMXVuVbwRGHTXL214OZpwAg-b7V9hCjuQFqOayfqH7NkOeI-5E13ekXSztOfbw-LVbBSx4ZJC-vw1wT9Tu_plebBGH0OITUOYO66Nj1s1mO_kt2FENun4ridh3h-2QkHgHZZ28SEd76AWUAg5GyYYsVpZXpMUGdMF5iNoY7HUjdhYKPKRgn_AvMGglBL6ilMevoIPp3I6pEId6lvEGrP4VIvsqJQ" alt="A warm, high-quality portrait of an elderly Nigerian woman smiling gently at the camera. The lighting is soft and natural, emphasizing the wisdom and resilience in her expression. The background is a blurred, sunlit domestic interior, creating a peaceful and dignified atmosphere. The image uses a warm color palette with soft golden highlights to evoke a sense of hope and professional care consistent with the DeeCares brand." className="w-full h-full object-cover" />
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbZbOl57BkAQeGrkyijOlw6qTw0YLTniz8-HM-J1v265zMxtHMXVuVbwRGHTXL214OZpwAg-b7V9hCjuQFqOayfqH7NkOeI-5E13ekXSztOfbw-LVbBSx4ZJC-vw1wT9Tu_plebBGH0OITUOYO66Nj1s1mO_kt2FENun4ridh3h-2QkHgHZZ28SEd76AWUAg5GyYYsVpZXpMUGdMF5iNoY7HUjdhYKPKRgn_AvMGglBL6ilMevoIPp3I6pEId6lvEGrP4VIvsqJQ" alt="An elderly Nigerian woman smiling gently at the camera" className="w-full h-full object-cover" />
                     </div>
                     <div className="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
                 </div>

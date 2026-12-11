@@ -24,7 +24,7 @@ const ReviewsSection = () => {
             <section className="py-24 bg-neutral-background overflow-hidden" id="reviews-section">
                 <div className="mx-auto max-w-300 px-4">
                     <div className="text-center mb-16">
-                        <h1 className="font-bold text-[48px] text-primary"> Voices of Impact </h1>
+                        <h2 className="font-bold text-[48px] text-primary"> Voices of Impact </h2>
                         <p className="font-normal text-lg text-foreground/70"> Here from the people we've been able to reach</p>
                     </div>
                     <div className="flex flex-col md:flex-row gap-8">
@@ -59,13 +59,13 @@ const ReviewCard = ({first_name, last_name, title, location, reviewBody}:ReviewC
     return (
         <div className="bg-surface p-10 rounded-xl shadow-sm border border-outline-variant/20 flex-1 flex flex-col justify-between">
             <div className="space-y-6">
-                <MdOutlineFormatQuote className="text-secondary-container text-4xl" />
+                <MdOutlineFormatQuote aria-hidden="true" className="text-secondary-container text-4xl" />
                 <p className="font-normal text-base italic text-foreground/70">"{reviewBody}"</p>
             </div>
             <div className="mt-8 flex items-center gap-4">
                 <div className="w-12 h-12 rounded-full bg-primary/15 flex items-center justify-center font-bold text-primary">{first_name.charAt(0)+last_name.charAt(0)}</div>
                 <div>
-                    <h4 className="font-sm text-foreground/80">{first_name} {last_name}</h4>
+                    <p className="font-sm text-foreground/80">{first_name} {last_name}</p>
                     <div className="font-xs text-foreground/70 flex gap-1">
                         <p>{title}</p>
                         <p>{location}</p>

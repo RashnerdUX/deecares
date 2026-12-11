@@ -8,9 +8,9 @@ const ProgramsSection = () => {
                 <div className="mx-auto max-w-300 items-center px-4">
                     {/* The title */}
                     <div className="space-y-4 text-center mb-16">
-                        <h1 className="text-5xl font-bold text-primary">
+                        <h2 className="text-5xl font-bold text-primary">
                             Our Programs
-                        </h1>
+                        </h2>
                         <p className="max-w-2xl mx-auto text-lg text-foreground/70 font-normal">
                             Comprehensive support systems designed to address the unique challenges of aging in the 21st century
                         </p>

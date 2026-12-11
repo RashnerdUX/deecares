@@ -31,7 +31,7 @@ const GallerySection = () => {
                 <div className="mx-auto max-w-300 px-4">
                     <div className="flex justify-between items-end mb-12">
                         <div className="max-w-xl">
-                            <h1 className="font-bold text-[48px] text-primary"> See Us In Action </h1>
+                            <h2 className="font-bold text-[48px] text-primary"> See Us In Action </h2>
                             <p className="font-normal text-lg text-foreground/70">Moments from our recent community outreaches and events across the nation.</p>
                         </div>
                         <button className="hidden md:flex items-center gap-2 text-primary font-sm hover:underline transition-all">View Full Gallery <MdOutlineGridView /></button>

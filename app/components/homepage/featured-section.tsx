@@ -12,7 +12,7 @@ const FeaturedSection = () => {
                         </div>
                         {/* Information about the featured content */}
                         <div className="md:w-1/2 p-12 lg:p-20 text-primary-foreground flex flex-col justify-center space-y-8">
-                            <span className="inline-block px-4 py-2.5 bg-secondary-container text-secondary font-semibold text-xs md:py-1 md:text-lg rounded-full w-fit uppercase tracking-wider">Featured Campaign</span>
+                            <span className="inline-block px-4 py-2.5 bg-secondary-container text-secondary-fixed-foreground font-semibold text-xs md:py-1 md:text-lg rounded-full w-fit uppercase tracking-wider">Featured Campaign</span>
                             <h2 className="font-bold text-2xl md:text-4xl text-wrap"> Christmas Special </h2>
                             <p className="font-normal text-lg opacity-90">Your little donation goes a long way to putting a smile on the Elderly and ensuring their continued ease of living on this blue planet</p>
                             <div className="flex flex-wrap gap-4">
