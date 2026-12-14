@@ -21,7 +21,7 @@ const ProgramsSection = () => {
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
                         <ProgramCard icon={<MdOutlineMedicalServices className="text-primary group-hover:text-primary-foreground text-3xl"/>} to="/programs/preventive-health" title="Preventive Health" body="Regular health screenings and medication management for chronic conditions"/>
                         <ProgramCard icon={<MdOutlineDirectionsRun className="text-primary group-hover:text-primary-foreground text-3xl"/>} to="/programs/wellness-socialization" title="Activities" body="Engaging the elderly in light activities to keep mind, body & soul active"/>
-                        <ProgramCard icon={<MdOutlineMedication className="text-primary group-hover:text-primary-foreground text-3xl"/>} to="/programs" title="Free Drugs" body="Provision of essential supplements to support their detriorating health "/>
+                        <ProgramCard icon={<MdOutlineMedication className="text-primary group-hover:text-primary-foreground text-3xl"/>} to="/programs" title="Free Drugs" body="Provision of essential supplements to support their deteriorating health "/>
                         <ProgramCard icon={<MdOutlineCampaign className="text-primary group-hover:text-primary-foreground text-3xl" />} to="/programs/advocacy-rights" title="Advocacy" body="Educating the public on the intricacies associated with elderly care"/>  
                     </div>
                 </div>

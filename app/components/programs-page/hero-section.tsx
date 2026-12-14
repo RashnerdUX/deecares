@@ -7,7 +7,7 @@ const HeroSection = () => {
                 <div className="space-y-8">
                     <span className="text-primary font-semibold uppercase tracking-widest md:mb-2 text-sm block"> What We Do</span>
                     <h1 className="text-4xl md:text-5xl font-bold text-foreground text-wrap">Pillars of Compassion for Nigeria's Elderly</h1>
-                    <p className="text-foreground/70 text-sm md:text-base">At DeeCares Foundation, we believe that every senior citizen deserves to live with dignity, health and social connection. Our work is built upon four core pillars to designed to address the unique physical, emotional and systemic challenges faced by the elderly in our community</p>
+                    <p className="text-foreground/70 text-sm md:text-base">At DeeCares Foundation, we believe that every senior citizen deserves to live with dignity, health and social connection. Our work is built upon four core pillars designed to address the unique physical, emotional and systemic challenges faced by the elderly in our community</p>
                 </div>
                 {/* Image */}
                 <div className="relative">

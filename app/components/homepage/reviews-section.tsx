@@ -25,7 +25,7 @@ const ReviewsSection = () => {
                 <div className="mx-auto max-w-300 px-4">
                     <div className="text-center mb-16">
                         <h2 className="font-bold text-[48px] text-primary"> Voices of Impact </h2>
-                        <p className="font-normal text-lg text-foreground/70"> Here from the people we've been able to reach</p>
+                        <p className="font-normal text-lg text-foreground/70"> Hear from the people we've been able to reach</p>
                     </div>
                     <div className="flex flex-col md:flex-row gap-8">
                         {reviews.map((review, index) => {

@@ -5,10 +5,10 @@ import CTASection from "~/components/programs-page/cta-section";
 
 export function meta ({}:Route.MetaArgs){
     return [
-        { title: "Our Programs | DeeCaresFoundation"},
+        { title: "Our Programs | DeeCares Foundation"},
         {
             name: "description",
-            content: ""
+            content: "Explore DeeCares Foundation's four programs: preventive health, wellness and socialization, home care, and advocacy for Nigeria's elderly."
         }
     ];
 }

@@ -27,7 +27,7 @@ const listOfPrograms: ProgramCardProps[] = [
     body: "Combating senior isolation and mental decline through active community engagement, recreation, and peer support networks.",
     programPoints: [
       {text: "Senior Activity Centers in 12 local governments",},
-      {text: "Digital literacy workshops for grand-parents",},
+      {text: "Digital literacy workshops for grandparents",},
       {text: "Intergenerational mentorship programs",}
     ],
     keyStatistic: "40%",
@@ -77,7 +77,7 @@ const CoreProgramsSection = () => {
           <div className="flex flex-wrap justify-between mb-10">
             <div className="space-y-4">
               <h2 className="text-primary font-bold text-5xl">Our Core Programs</h2>
-              <p className="text-body-lg text-muted-foreground">Sustainable programs for the well being of Senior citizens</p>
+              <p className="text-body-lg text-muted-foreground">Sustainable programs for the well-being of Senior citizens</p>
             </div>
           </div>
 
